@@ -95,6 +95,22 @@ export default {
     }
     if (url.pathname === '/manifest.webmanifest') return new Response(JSON.stringify({ name: 'Dear Google', short_name: 'Dear Google', description: 'An open letter', lang: 'en-US', start_url: '/', scope: '/', display: 'standalone', theme_color: '#6750a4', background_color: '#fef7ff', icons: [{ src: '/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }] }), { headers: { 'content-type': 'application/manifest+json', 'cache-control': 'public, max-age=86400' } });
     if (url.pathname === '/icon.svg') return new Response('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#6750a4"/><text x="256" y="354" font-family="Roboto,Arial,sans-serif" font-size="300" font-weight="500" text-anchor="middle" fill="#fff">G</text></svg>', { headers: { 'content-type': 'image/svg+xml', 'cache-control': 'public, max-age=86400' } });
+    if (url.pathname === '/narration.mp3') {
+      if (req.method !== 'GET' && req.method !== 'HEAD') return new Response(null, {status:405, headers:{Allow:'GET, HEAD'}});
+      const audio = await env.KV.get('narration:mp3', 'arrayBuffer');
+      if (!audio) return new Response('Narration not available yet', {status:503, headers:{'cache-control':'no-store'}});
+      const n = audio.byteLength;
+      const headers = {'content-type':'audio/mpeg','accept-ranges':'bytes','cache-control':'public, max-age=300'};
+      const range = req.headers.get('range');
+      if (range) {
+        const m = /^bytes=(\d*)-(\d*)$/.exec(range);
+        const start = m && m[1] ? Number(m[1]) : m && m[2] ? Math.max(0,n-Number(m[2])) : n;
+        const end = m && m[1] && m[2] ? Math.min(n-1,Number(m[2])) : n-1;
+        if (!m || start >= n || start > end || !Number.isSafeInteger(start) || !Number.isSafeInteger(end)) return new Response(null,{status:416,headers:{...headers,'content-range':'bytes */'+n}});
+        return new Response(req.method === 'HEAD' ? null : audio.slice(start,end+1),{status:206,headers:{...headers,'content-range':'bytes '+start+'-'+end+'/'+n,'content-length':String(end-start+1)}});
+      }
+      return new Response(req.method === 'HEAD' ? null : audio,{headers:{...headers,'content-length':String(n)}});
+    }
     if (url.pathname !== '/') return new Response('not found', { status: 404 });
     const g = isGoogle(req, env, url), w = who(req);
     if (g) {
@@ -104,7 +120,7 @@ export default {
         ctx.waitUntil(notify(env, `GOOGLE IP OPENED THE LETTER\nIP ${w.ip} | AS${w.asn} ${w.org || ''}\n${[w.city, w.region, w.country].filter(Boolean).join(', ')} | colo ${w.colo}\nUA ${w.ua}\nReferrer ${w.ref || 'none'} | Lang ${w.alang} | ${w.http} ${w.tls}\n${new Date().toISOString()}`));
       }
     }
-    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#6750a4"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><title>Dear Google</title><style>${CSS}</style></head><body><header class="bar"><i>G</i><span>An open letter</span></header><main>${BODY}</main>${g ? `<script>${TRACK}</script>` : ''}</body></html>`;
+    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#6750a4"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg" type="image/svg+xml"><title>Dear Google</title><style>${CSS}</style></head><body><header class="bar"><i>G</i><span>An open letter</span></header><main><div style="padding:16px 24px;background:var(--sc);border-radius:28px"><label for="narration">Listen to the letter</label><audio id="narration" controls preload="none" style="display:block;width:100%;margin-top:8px" src="/narration.mp3"></audio></div>${BODY}</main>${g ? `<script>${TRACK}</script>` : ''}</body></html>`;
     return new Response(html, { headers: { 'content-type': 'text/html;charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex', 'referrer-policy': 'no-referrer' } });
   }
 };
