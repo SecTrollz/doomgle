@@ -1,0 +1,23 @@
+{
+  "display_information": {
+    "name": "Dear Google Alerts",
+    "description": "Posts an alert when a Google IP opens the letter, plus a read-or-ignored summary.",
+    "background_color": "#6750a4"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "Dear Google Alerts",
+      "always_online": false
+    }
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": ["incoming-webhook"]
+    }
+  },
+  "settings": {
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}
