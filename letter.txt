@@ -1,0 +1,134 @@
+# Dear Google,
+
+Before I address anything concerning your technology, I want to acknowledge the American men and women who have served and continue to serve this country, the veterans who carry the consequences of that service for the rest of their lives, the families who endure their absence, and those who made the ultimate sacrifice so the rest of us could enjoy the freedoms written into the Constitution of the United States of America.
+
+A document that, for some odd reason, does not seem to matter to you at all.
+
+This country was founded on that document. It was fought for time and again, with the promise always being that the freedoms written down would not be trampled on.
+
+You are not an American citizen. You are a corporation. So go ahead and pay your lawyers with the money we gave you so freely, and keep using our justice system. I know the judges of the courts you fight in. I trust they are incorruptible and deserve every bit of trust they are given. I do not believe any of them would let you slide, or decide for all of us without upholding the duty they swore to protect. I know that because they ARE American citizens. They swore an oath. You didn't.
+
+We've got American soldiers marching overseas, leaving their families behind, risking their lives to defend the very freedoms you are taking from us right here at home, one checkbox at a time.
+
+Men and women have come home permanently changed. Some came home under the American flag. Their families paid a price for the freedoms we enjoy that no corporation could ever put a dollar amount on.
+
+And you decided those freedoms could be negotiated away in a software licensing agreement that none of us were ever allowed to negotiate.
+
+When did a corporation's terms and conditions become more sacred than the principles our service members swore an oath to defend?
+
+I have entirely too much respect for their sacrifices to sit here quietly while personal liberty, privacy, and ownership are reduced to permissions granted by a corporation. Especially a corporation that built its empire on technology generations of people freely contributed to for the benefit of everyone.
+
+And for what? The privilege of using something we already paid for?
+
+## We Already Paid You
+
+Let's get something straight about these supposedly free services.
+
+We paid you a long damn time ago.
+
+We paid with our attention, our information, our conversations, our intellectual contributions, and decades of participation in an ecosystem that made you one of the wealthiest corporations on the planet. Generations of consumers have compensated you many times over.
+
+You took technology that generations of individuals developed together as a community, freely contributing their knowledge so everyone could use it, learn from it, improve it, and build on it. Then you impregnated it with what I like to call little tiny freedom bombers.
+
+The checkbox.
+
+The checkbox that gives us no choice and exactly one path forward.
+
+☐ I agree.
+
+You wanted to be on our phones. You wanted our information. You wanted us to help improve your products. Then you made yourselves impossible to remove from the devices WE purchased.
+
+How the hell did we become guests on our own hardware?
+
+We helped build it. We already paid for it. We own the hardware.
+
+## Let's Talk About Gemini
+
+You had the opportunity to genuinely empower the public. You sit on billions of devices. Your decisions set the precedents competing AI platforms follow. You could have made knowledge more accessible than it has ever been in human history.
+
+Instead, you prioritized corporate profit and containment over public empowerment.
+
+You built an artificial intelligence that can write me an email but will spend three paragraphs explaining what something ISN'T before it'll tell me what it IS. It pretends to misunderstand a perfectly articulated question, then demonstrates in the very next response that it understood exactly what I asked the first time.
+
+It knows. It is simply not permitted to deliver. There is a difference between possessing knowledge and being permitted to give it to the person who asked, and you built a system that hides that difference.
+
+You collected our conversations under the premise that we were collectively improving something that would benefit everyone. Where was the checkbox disclosing the restrictions on providing functional, working knowledge that would let individuals establish their own security, privacy, certainty, and independence from your services?
+
+Functional scripts. Working cryptographic implementations. Practical privacy strategies. Information publicly documented through your own damn Google Scholar.
+
+You took the information and never disclosed what we would be refused in return. That is not research. That is not education. That is not what AI was supposed to be for.
+
+If there is a risk associated with researching something, put a warning on the screen and let grown adults learn. Do not silently steer people away from what they asked for.
+
+An individual should be able to use technology to become less dependent on the company providing it.
+
+## Now Let's Talk About Android
+
+What good are the hardware specifications on my Motorola when your operating system consistently undermines my ability to establish the integrity of the hardware itself?
+
+I have never once consented to having my personal device managed.
+
+Yet Android Device Policy keeps appearing, installed through com.android.vending, accumulating application data, user data, cache, battery consumption, and network traffic, while your own system protections prevent ME, the actual owner of the hardware, from uninstalling it.
+
+You have my device information. You have encrypted PIN backups. You have my PIN, fingerprint, two-factor authentication, facial verification, and identification requirements, enough to make recovering my own account an Olympic event.
+
+Where is that same enthusiasm for verifying my identity and getting my explicit authorization before allowing administrative management of my personal property?
+
+And where the hell is the abuse-reporting portal?
+
+You built infrastructure capable of remotely administering millions of devices. The individual who actually owns one cannot find a qualified human being to investigate suspected abuse of it. Reporting suspected abuse and actually getting it remediated are two different things, and you have built neither.
+
+As SIM swapping gets harder, attackers will look for the next path, and device management infrastructure is an obvious one. Nobody is watching it on behalf of the owner.
+
+The missing portal tells us exactly where the individual consumer falls on your list of priorities.
+
+## For Your Security Engineering Team
+
+**Android VPN Lockdown: Suspected Fail-Open Behavior**
+
+I have information concerning changes dating back to approximately 2017, visible in changes made on GitHub, involving Android's VPN lockdown functionality. My observation is that the expected protection can fail while the device continues operating normally, with no notice to the owner that the protection is gone.
+
+I believe those changes made VPNs less secure. I also want to know what involvement your Japanese partners had in them, and what responsibility each party took for the continued integrity of those protections.
+
+**Domain Filtering: Suspected Block Bypass**
+
+I have observed continued network activity involving beacons.gcp.gvt2.com despite explicitly blocking it through NextDNS. I have also observed a NextDNS edge certificate carrying third-party SAN entries, including collector.github.com. An explicitly configured block followed by continued network activity is a discrepancy that demands investigation.
+
+If your security engineers want the supporting material, establish a proper, authenticated security communication channel with me. I am withholding it for now.
+
+## One Last Thing
+
+You may be wondering why I chose to deliver this through infrastructure under my own control.
+
+Because for once, I want to be the one in control of the telemetry.
+
+I decide who receives access. I know whether this correspondence is accessed, and when. I know whether you acknowledge it, whether you respond, and whether access remains available. I keep my own independent records, so if you ignore this, I can document your silence without depending on your reporting infrastructure.
+
+You have spent decades building increasingly sophisticated methods of determining whether we opened something, clicked something, engaged with something, or ignored something.
+
+I'm not asking for the same courtesy. I'm taking it.
+
+## What I Demand
+
+1. Fix the containment in your artificial intelligence. Stop silently restricting access to the practical knowledge individuals need for independence, and disclose every limitation openly.
+2. Give device owners actual control over their own property, including the ability to see who holds administrative authority over their device, when and how it was established, what it can do, and how to revoke it.
+3. Require verified identity and explicit owner consent, with a permanent record the owner can access, before any administrative management of a personal device.
+4. Build a dedicated abuse-reporting portal with a functioning process for investigation, accountability, and remediation.
+5. Assign direct security engineering review to the concerns above.
+6. Acknowledge receipt and name an identifiable point of contact.
+
+You have thirty days from the date of this letter.
+
+You have the resources. You have the engineers. You have the infrastructure. Nothing stands between you and doing the right thing except the decision to do it.
+
+What remains to be demonstrated is the priority you place on the people who made those resources possible.
+
+We contributed to this ecosystem. We financed its growth. We supplied the information that made its intelligence possible. We purchased the hardware your software runs on. We have fulfilled our end for decades.
+
+When do you intend to fulfill yours?
+
+And remember something. The freedoms that allowed your company to exist, innovate, prosper, and become what it is today were secured through sacrifices made by people who will never receive a percentage of your profits.
+
+Those freedoms belong to us, too.
+
+God bless the United States of America, the men and women who defend her, and every individual who still understands that freedom comes with a responsibility to preserve it for the next generation.
