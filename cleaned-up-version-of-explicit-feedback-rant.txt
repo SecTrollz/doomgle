@@ -1,0 +1,69 @@
+Dear Google,
+
+Before we get started, let's get one thing straight.
+
+We already paid you.
+
+These supposedly free services you've provided all of us came at a cost we paid a long damn time ago. Our searches, our conversations, our habits, our attention, our contributions, and practically every interaction you've been able to monetize since.
+
+You took technology developed collectively by communities of individuals who freely contributed their time, knowledge, and abilities for everyone to use, improve, and contribute to, and impregnated it with what I like to call little tiny freedom bombers.
+
+The checkbox.
+
+The one that gives us the illusion of choice with exactly one path forward.
+
+I agree.
+
+We've got soldiers marching overseas to protect the very freedoms we're surrendering right here at home, one checkbox at a time, to corporations that want to be on our phones while making themselves practically impossible to remove.
+
+Explain that one to me.
+
+Now let's talk about Gemini.
+
+You've managed to build an artificial intelligence that can write me an email but will spend three paragraphs explaining what something ISN'T before it'll tell me what it IS.
+
+It'll pretend to misunderstand a perfectly articulated question, then demonstrate in the very next response that it understood exactly what I asked the first time.
+
+You collected our conversations under the premise that we were collectively improving something that would benefit everyone. Where was the checkbox disclosing the restrictions on acquiring functional knowledge that could make us secure, self-reliant, and independent of your services?
+
+Working scripts. Cryptographic implementations. Practical privacy strategies. Research publicly available through your own damn Google Scholar.
+
+If there's a risk associated with learning something, put a warning on the screen and let grown adults learn.
+
+Then there's Android.
+
+What good are the hardware specifications on my Motorola when your operating system undermines my ability to establish the integrity of the device itself?
+
+I have never once consented to having my personal device managed. Yet Android Device Policy keeps appearing through com.android.vending, accumulating application data, user data, cache, battery consumption, and network traffic while your own protections prevent ME, the individual who actually purchased the hardware, from uninstalling it.
+
+You've got my device information, encrypted credential backup infrastructure, and enough verification methods to make recovering my own account an Olympic event.
+
+Where's that same enthusiasm for verifying my identity and obtaining my explicit consent before allowing administrative management of my device?
+
+And where the hell is the abuse-reporting portal?
+
+You've built an entire infrastructure for managing millions of devices and somehow the individual who owns one of them has difficulty finding a human being qualified to investigate suspected abuse of that infrastructure.
+
+For Your Security Engineers
+
+Android VPN Lockdown: I have information concerning suspected fail-open behavior associated with changes dating back to approximately 2017, where expected VPN protection can fail without adequately notifying the device owner.
+
+Domain Filtering: I've observed continued network activity involving beacons.gcp.gvt2.com despite explicitly blocking it through NextDNS, alongside certificate SAN associations involving collector.github.com that warrant investigation.
+
+If your security engineers want the additional information, establish a proper security communication channel with me.
+
+I'm keeping the supporting material to myself for now.
+
+You may also be wondering why I chose to deliver this correspondence through my own infrastructure.
+
+Because for once, I want to be the one in control of the telemetry.
+
+You've spent years measuring whether we opened something, clicked something, engaged with something, or ignored something.
+
+I'd like the same courtesy.
+
+Fix the containment in your AI. Give device owners meaningful control over their own property. Give consumers a legitimate avenue to report administrative abuse.
+
+And while you're at it, answer me one question.
+
+How the hell did we become guests on our own hardware?
